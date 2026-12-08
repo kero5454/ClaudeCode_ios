@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "poster-hero": {
+      "commit": "cfd8c4fa3a1eafcbc229808d1c55dd8de086924b",
+      "computedHash": "0e0a9f287f4f27d4d0f3911af11af2e4167fe15ae4a5370208f8343d815a6b73",
+      "skillPath": "skills/poster-hero/SKILL.md",
+      "source": "nexu-io/open-design",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
